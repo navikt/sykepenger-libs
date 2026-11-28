@@ -50,4 +50,4 @@ samme versjonsnummer i en tjeneste.
 ## For Nav-ansatte
 
 Interne henvendelser kan sendes via Slack i kanalen
-[#team-sas-værsågod](https://nav-it.slack.com/archives/C019637N90X).
+[#sykepenger-værsågod](https://nav-it.slack.com/archives/C019637N90X).
