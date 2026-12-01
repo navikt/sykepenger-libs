@@ -14,6 +14,7 @@ tjenestene kan ta i bruk akkurat de bibliotekene de trenger.
 | [`logging`](logging/README.md)     | Felles logback-oppsett (Team Logs / OpenSearch), loggefunksjoner, og MDC-oppsett |
 | [`outbox`](outbox/README.md)       | Outbox i Postgres som publiserer meldinger på rapiden fra poden som er leder     |
 | [`postgres`](postgres/README.md)   | Datasource, Flyway-migrering og testdatabase for Postgres i Nais-apper           |
+| [`record-consumer`](record-consumer/README.md) | `RapidsConnection.register` som kjører en `RecordConsumer` fra tbd-libs sammen med rapiden |
 | [`testing`](testing/README.md)     | Hjelpemidler til testing - assertions og testdatagenerering                      |
 
 Se den enkelte modulens README (linket til i tabellen over) for hvordan den brukes.

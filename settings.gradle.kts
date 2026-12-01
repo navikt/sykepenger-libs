@@ -7,6 +7,7 @@ include(
     "logging",
     "outbox",
     "postgres",
+    "record-consumer",
     "testing",
 )
 
